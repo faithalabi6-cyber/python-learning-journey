@@ -1,5 +1,5 @@
 # Read the number
-n = int(input())
+n = 6
 
 # Print multiplication table
 

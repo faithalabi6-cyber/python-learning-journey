@@ -1,4 +1,4 @@
-s = "abcabcbb"
+s = "abcadee"
 longest = 0
 current = ""
 
